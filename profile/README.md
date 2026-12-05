@@ -31,7 +31,7 @@ Mac, Windows, Linux, iPhone and Android, in 14 languages.
 | | |
 |---|---|
 | **Install it on your server, free** | Open source under the AGPL-3.0, on your own Linux server, and it updates itself: `curl -fsSL https://dougbot.app/install \| sh` · [How to install](https://github.com/DougBotAPP/dougbot#install-on-your-server) |
-| **Have our team implement it** | Not a cloud subscription: our team sets DougBot up for your business, on a server that is yours alone, with support. [Join the implementation list](https://dougbot.app/#lista) |
+| **Have our team implement it** | Not a SaaS: our team installs DougBot on a server that is your company's alone, sets up the agents for your business and stays with you. [Join the implementation list](https://dougbot.app/#lista) |
 | **Get the apps** | Desktop for Mac, Windows and Linux; phone for iPhone and Android: [dougbot.app/download](https://dougbot.app/download) |
 
 **Open source.** The code is at [`DougBotAPP/dougbot`](https://github.com/DougBotAPP/dougbot). Anyone can fork it,
@@ -50,8 +50,8 @@ cliente, WhatsApp e apps para Mac, Windows, Linux, iPhone e Android, em 14 idiom
 
 - **Instale no seu servidor, grátis:** open source sob a AGPL-3.0, no seu próprio servidor Linux, e ele se atualiza
   sozinho. `curl -fsSL https://dougbot.app/install | sh` · [Como instalar](https://github.com/DougBotAPP/dougbot/blob/main/.github/README.pt-BR.md#instalar-no-seu-servidor)
-- **Peça para o nosso time implantar:** não é uma assinatura na nuvem. O nosso time implanta o DougBot para o seu
-  negócio, num servidor só seu, com suporte. [Entrar na lista de implantação](https://dougbot.app/#lista)
+- **Deixe o nosso time implementar:** não é um SaaS. O nosso time instala o DougBot num servidor só da sua empresa,
+  monta os agentes para o seu negócio e acompanha você. [Entrar na lista de implementação](https://dougbot.app/#lista)
 - **Baixe os apps:** computador (Mac, Windows e Linux) e celular (iPhone e Android) em
   [dougbot.app/download](https://dougbot.app/download).
 
