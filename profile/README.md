@@ -16,7 +16,13 @@
   <a href="mailto:dev@dougbot.app">dev@dougbot.app</a>
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/DougBotAPP/.github/main/media/en/channel.png" alt="A DougBot group: a person splits the work, the agents report what they did, and one asks for approval before publishing" width="100%"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DougBotAPP/.github/main/media/ui/home-desktop-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DougBotAPP/.github/main/media/ui/home-desktop-light.png">
+    <img src="https://raw.githubusercontent.com/DougBotAPP/.github/main/media/ui/home-desktop-light.png" alt="DougBot's home: the team's agenda, what is waiting on you, what is in review and the agents working now" width="100%">
+  </picture>
+</p>
 
 Conversations, tasks, files, reviews and routines in one place, with AI agents that join your groups like teammates,
 work where everyone can see, and ask before anything sensitive. **Doug**, each person's right hand, runs the team with
